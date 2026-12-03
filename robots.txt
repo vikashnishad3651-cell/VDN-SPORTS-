@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vikashnishad3651-cell.github.io/VDN-SPORTS-/sitemap.xml
